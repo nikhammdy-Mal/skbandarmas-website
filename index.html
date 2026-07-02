@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEKOLAH KEBANGSAAN ANDA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="assets/logo.png" alt="logo">
+    <h1>SEKOLAH KEBANGSAAN ANDA</h1>
+  </div>
+
+  <nav>
+    <a href="#utama">Utama</a>
+    <a href="#berita">Berita</a>
+    <a href="#info">Info Sekolah</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#hubungi">Hubungi</a>
+  </nav>
+</header>
+
+<section class="hero" id="utama">
+  <h2>Selamat Datang ke Portal Rasmi Sekolah</h2>
+  <p>Pendidikan Berkualiti, Insan Terdidik, Negara Sejahtera</p>
+</section>
+
+<section class="cards">
+  <div class="card">📢 Pengumuman Terkini</div>
+  <div class="card">📰 Aktiviti Sekolah</div>
+  <div class="card">📅 Kalendar Akademik</div>
+</section>
+
+<section id="berita" class="box">
+  <h2>📰 Berita Terkini</h2>
+
+  <div class="news">
+    <h3>Hari Sukan Sekolah 2026</h3>
+    <p>Program tahunan berjaya dilaksanakan dengan meriah.</p>
+  </div>
+
+  <div class="news">
+    <h3>Program STEM</h3>
+    <p>Murid didedahkan dengan teknologi dan inovasi.</p>
+  </div>
+
+  <div class="news">
+    <h3>Hari Anugerah Cemerlang</h3>
+    <p>Pengiktirafan kepada murid cemerlang akademik.</p>
+  </div>
+</section>
+
+<section id="info" class="box">
+  <h2>🏫 Info Sekolah</h2>
+  <p>Alamat: Sekolah Kebangsaan Anda</p>
+  <p>Telefon: 012-3456789</p>
+  <p>Email: info@sekolah.edu.my</p>
+</section>
+
+<section id="galeri" class="box">
+  <h2>📸 Galeri</h2>
+
+  <div class="gallery">
+    <div class="img">Gambar 1</div>
+    <div class="img">Gambar 2</div>
+    <div class="img">Gambar 3</div>
+  </div>
+</section>
+
+<section id="hubungi" class="box">
+  <h2>📞 Hubungi Kami</h2>
+
+  <form onsubmit="return sendMsg()">
+    <input type="text" placeholder="Nama" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Mesej" required></textarea>
+    <button type="submit">Hantar</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Sekolah Kebangsaan Anda</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
